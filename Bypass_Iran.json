@@ -4,6 +4,16 @@
 }
 ,{
     "action": "route",
+    "domain_regex": [
+        "^[a-z][a-z0-9_-]*$"
+    ],
+    "domain_suffix": [
+        "lan",
+        "local",
+        "localdomain",
+        "localhost",
+        "home.arpa"
+    ],
     "ip_is_private": true,
     "outbound": "direct"
 }
@@ -16,4 +26,3 @@
     ]
 }
 ]
-

@@ -10,5 +10,12 @@
         "geosite-ru-blocked"
     ]
 }
+,{
+    "action": "route",
+    "ip_cidr": [
+        "66.22.192.0/18",
+        "138.128.140.240/28"
+    ],
+    "outbound": "proxy"
+}
 ]
-
